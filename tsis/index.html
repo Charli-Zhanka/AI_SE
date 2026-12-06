@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="meta.title"></title>
+  <meta name="description" content="" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skipToContent"></a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" data-i18n-aria-label="a11y.homeLink">
+        <img class="brand-icon" src="./favicon.svg" alt="" width="28" height="28" aria-hidden="true" />
+        <span class="brand-name" data-i18n="brand.name"></span>
+      </a>
+
+      <nav id="primary-nav" class="primary-nav" data-i18n-aria-label="a11y.primaryNav">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#education" data-i18n="nav.education"></a></li>
+          <li><a class="nav-link" href="#subjects" data-i18n="nav.subjects"></a></li>
+          <li><a class="nav-link" href="#projects" data-i18n="nav.projects"></a></li>
+          <li><a class="nav-link" href="#hobbies" data-i18n="nav.hobbies"></a></li>
+          <li><a class="nav-link" href="#plans" data-i18n="nav.plans"></a></li>
+          <li><a class="nav-link" href="#contact" data-i18n="nav.contact"></a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switcher" role="group" data-i18n-aria-label="a11y.langSwitcher">
+          <button type="button" class="lang-btn" data-lang="kk" data-i18n="lang.kkLabel" data-i18n-aria-label="lang.kkAria" aria-pressed="false"></button>
+          <button type="button" class="lang-btn" data-lang="ru" data-i18n="lang.ruLabel" data-i18n-aria-label="lang.ruAria" aria-pressed="false"></button>
+          <button type="button" class="lang-btn" data-lang="en" data-i18n="lang.enLabel" data-i18n-aria-label="lang.enAria" aria-pressed="false"></button>
+        </div>
+
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" data-i18n-aria-label="a11y.menuOpen">
+          <svg class="icon-menu" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <noscript>
+      <div class="container noscript-wrap">
+        <div class="noscript-banner" role="note">
+          <p lang="kk">Мәтіндерді көру және тілді ауыстыру үшін браузерде JavaScript-ті қосыңыз.</p>
+          <p lang="ru">Для отображения текстов и переключения языков включите JavaScript в браузере.</p>
+          <p lang="en">Please enable JavaScript in your browser to display page content and switch languages.</p>
+        </div>
+      </div>
+    </noscript>
+
+    <section id="home" class="section hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow" data-i18n="home.eyebrow"></p>
+          <h1 class="hero-title" data-i18n="home.title"></h1>
+          <p class="hero-intro" data-i18n="home.intro"></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects" data-i18n="home.ctaProjects"></a>
+            <a class="btn btn-secondary" href="#contact" data-i18n="home.ctaContact"></a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="./assets/hero-illustration.svg" width="440" height="320" alt="" data-i18n-alt="home.imageAlt" />
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title" data-i18n="education.title"></h2>
+        <dl class="education-grid">
+          <div class="card edu-card">
+            <dt class="edu-label" data-i18n="education.universityLabel"></dt>
+            <dd class="edu-value" data-i18n="education.universityValue"></dd>
+          </div>
+          <div class="card edu-card">
+            <dt class="edu-label" data-i18n="education.majorLabel"></dt>
+            <dd class="edu-value" data-i18n="education.majorValue"></dd>
+          </div>
+          <div class="card edu-card">
+            <dt class="edu-label" data-i18n="education.yearLabel"></dt>
+            <dd class="edu-value" data-i18n="education.yearValue"></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="subjects" class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="subjects.title"></h2>
+        <p class="section-subtitle" data-i18n="subjects.subtitle"></p>
+        <ul class="cards-grid subjects-grid">
+          <li class="card">
+            <h3 class="card-title" data-i18n="subjects.items.web.title"></h3>
+            <p class="card-text" data-i18n="subjects.items.web.description"></p>
+          </li>
+          <li class="card">
+            <h3 class="card-title" data-i18n="subjects.items.mobile.title"></h3>
+            <p class="card-text" data-i18n="subjects.items.mobile.description"></p>
+          </li>
+          <li class="card">
+            <h3 class="card-title" data-i18n="subjects.items.oop.title"></h3>
+            <p class="card-text" data-i18n="subjects.items.oop.description"></p>
+          </li>
+          <li class="card">
+            <h3 class="card-title" data-i18n="subjects.items.se.title"></h3>
+            <p class="card-text" data-i18n="subjects.items.se.description"></p>
+          </li>
+          <li class="card">
+            <h3 class="card-title" data-i18n="subjects.items.db.title"></h3>
+            <p class="card-text" data-i18n="subjects.items.db.description"></p>
+          </li>
+          <li class="card">
+            <h3 class="card-title" data-i18n="subjects.items.cg.title"></h3>
+            <p class="card-text" data-i18n="subjects.items.cg.description"></p>
+          </li>
+          <li class="card">
+            <h3 class="card-title" data-i18n="subjects.items.netsec.title"></h3>
+            <p class="card-text" data-i18n="subjects.items.netsec.description"></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title" data-i18n="projects.title"></h2>
+        <p class="section-subtitle" data-i18n="projects.subtitle"></p>
+        <div class="cards-grid projects-grid">
+          <article class="card project-card">
+            <h3 class="card-title" data-i18n="projects.items.university.title"></h3>
+            <p class="card-text" data-i18n="projects.items.university.description"></p>
+            <ul class="tag-list">
+              <li class="tag" data-i18n="projects.items.university.tag1"></li>
+            </ul>
+          </article>
+
+          <article class="card project-card">
+            <h3 class="card-title" data-i18n="projects.items.sales.title"></h3>
+            <p class="card-text" data-i18n="projects.items.sales.description"></p>
+            <ul class="tag-list">
+              <li class="tag" data-i18n="projects.items.sales.tag1"></li>
+              <li class="tag" data-i18n="projects.items.sales.tag2"></li>
+            </ul>
+          </article>
+
+          <article class="card project-card">
+            <h3 class="card-title" data-i18n="projects.items.onlineshop.title"></h3>
+            <p class="card-text" data-i18n="projects.items.onlineshop.description"></p>
+            <ul class="tag-list">
+              <li class="tag" data-i18n="projects.items.onlineshop.tag1"></li>
+            </ul>
+          </article>
+
+          <article class="card project-card">
+            <h3 class="card-title" data-i18n="projects.items.graphics.title"></h3>
+            <p class="card-text" data-i18n="projects.items.graphics.description"></p>
+            <ul class="tag-list">
+              <li class="tag" data-i18n="projects.items.graphics.tag1"></li>
+              <li class="tag" data-i18n="projects.items.graphics.tag2"></li>
+            </ul>
+          </article>
+
+          <article class="card project-card">
+            <h3 class="card-title" data-i18n="projects.items.mobileui.title"></h3>
+            <p class="card-text" data-i18n="projects.items.mobileui.description"></p>
+            <ul class="tag-list">
+              <li class="tag" data-i18n="projects.items.mobileui.tag1"></li>
+              <li class="tag" data-i18n="projects.items.mobileui.tag2"></li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="skills-block">
+          <h3 class="subsection-title" data-i18n="skills.title"></h3>
+          <dl class="skills-grid">
+            <div class="card skill-card">
+              <dt class="skill-label" data-i18n="skills.categories.languages.label"></dt>
+              <dd class="skill-items" data-i18n="skills.categories.languages.items"></dd>
+            </div>
+            <div class="card skill-card">
+              <dt class="skill-label" data-i18n="skills.categories.backend.label"></dt>
+              <dd class="skill-items" data-i18n="skills.categories.backend.items"></dd>
+            </div>
+            <div class="card skill-card">
+              <dt class="skill-label" data-i18n="skills.categories.frontend.label"></dt>
+              <dd class="skill-items" data-i18n="skills.categories.frontend.items"></dd>
+            </div>
+            <div class="card skill-card">
+              <dt class="skill-label" data-i18n="skills.categories.mobile.label"></dt>
+              <dd class="skill-items" data-i18n="skills.categories.mobile.items"></dd>
+            </div>
+            <div class="card skill-card">
+              <dt class="skill-label" data-i18n="skills.categories.databases.label"></dt>
+              <dd class="skill-items" data-i18n="skills.categories.databases.items"></dd>
+            </div>
+            <div class="card skill-card">
+              <dt class="skill-label" data-i18n="skills.categories.graphics.label"></dt>
+              <dd class="skill-items" data-i18n="skills.categories.graphics.items"></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="hobbies" class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="hobbies.title"></h2>
+        <ul class="cards-grid hobbies-grid">
+          <li class="card">
+            <h3 class="card-title" data-i18n="hobbies.items.speaking.title"></h3>
+            <p class="card-text" data-i18n="hobbies.items.speaking.description"></p>
+          </li>
+          <li class="card">
+            <h3 class="card-title" data-i18n="hobbies.items.books.title"></h3>
+            <p class="card-text" data-i18n="hobbies.items.books.description"></p>
+          </li>
+          <li class="card">
+            <h3 class="card-title" data-i18n="hobbies.items.driving.title"></h3>
+            <p class="card-text" data-i18n="hobbies.items.driving.description"></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="plans" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title" data-i18n="plans.title"></h2>
+        <div class="card panel">
+          <p class="lead-text" data-i18n="plans.text"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="contact.title"></h2>
+        <div class="contact-grid">
+          <div class="card contact-card">
+            <p class="card-text" data-i18n="contact.description"></p>
+            <a
+              class="github-link"
+              href="https://github.com/Charli-Zhanka"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n-aria-label="contact.githubAria"
+            >
+              <svg class="github-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                <path
+                  fill="currentColor"
+                  d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-1.04-.01-1.88-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.35 1.12 2.92.85.09-.66.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.81 0 .27.18.6.69.49A10.22 10.22 0 0 0 22 12.23C22 6.58 17.52 2 12 2z"
+                />
+              </svg>
+              <span class="github-label" data-i18n="contact.githubLabel"></span>
+              <span class="github-handle" data-i18n="contact.githubUrlText"></span>
+            </a>
+          </div>
+
+          <div class="card privacy-card">
+            <h3 class="card-title" data-i18n="contact.privacyTitle"></h3>
+            <p class="card-text" data-i18n="contact.privacyText"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy" data-i18n="footer.copyright"></p>
+      <a class="footer-top" href="#home" data-i18n="footer.backToTop"></a>
+    </div>
+  </footer>
+
+  <script src="./translations.js"></script>
+  <script src="./i18n.js"></script>
+  <script src="./nav.js"></script>
+</body>
+</html>
